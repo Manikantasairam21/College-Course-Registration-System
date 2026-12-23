@@ -88,8 +88,6 @@ primary keys, foreign keys and relationships between entities.
 - AVG()
 - MAX()
 
-*SUM is a general SQL aggregate function; the main 30 queries use COUNT, AVG and MAX.*
-
 ### Constraints
 
 - PRIMARY KEY
