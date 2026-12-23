@@ -85,7 +85,6 @@ primary keys, foreign keys and relationships between entities.
 ### Aggregate Functions
 
 - COUNT()
-- SUM()*
 - AVG()
 - MAX()
 
