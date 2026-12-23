@@ -39,6 +39,13 @@ The project demonstrates the practical implementation of SQL concepts, database 
 | Result | Stores marks, grades and result status |
 | Enrollment_Log | Maintains course enrollment history |
 
+## Entity Relationship (ER) Diagram
+
+The ER diagram represents the database structure,
+primary keys, foreign keys and relationships between entities.
+
+![ER Diagram](ER_Diagram.png)
+
 ## 🔗 Database Relationships
 
 - Department → Student (One-to-Many)
